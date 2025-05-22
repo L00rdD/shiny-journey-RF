@@ -1,0 +1,7 @@
+# Personal configuration
+secrets.h
+
+# Build artifacts
+build/
+*.bin
+*.elf
